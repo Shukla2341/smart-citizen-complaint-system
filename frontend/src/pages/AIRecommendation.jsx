@@ -25,7 +25,7 @@ function AIRecommendation() {
     try {
 
       const res = await axios.post(
-        "http://localhost:5000/api/ai/recommend",
+        "https://ese2.onrender.com/api/ai/recommend",
         {
           name: employee.name,
           performanceScore:

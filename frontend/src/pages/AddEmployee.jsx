@@ -27,7 +27,7 @@ function AddEmployee() {
     try {
 
       const response = await axios.post(
-        "http://localhost:5000/api/employees",
+        "https://ese2.onrender.com/api/employees",
         {
           name: employee.name,
           email: employee.email,

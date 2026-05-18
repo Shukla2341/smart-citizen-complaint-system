@@ -12,7 +12,7 @@ function EmployeeList() {
   const fetchEmployees = async () => {
 
     const res = await axios.get(
-      "http://localhost:5000/api/employees"
+      "https://ese2.onrender.com/api/ai/recommend"
     );
 
     setEmployees(res.data);
