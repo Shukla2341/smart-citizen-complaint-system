@@ -24,7 +24,7 @@ function ComplaintList() {
     if (!confirmDelete) return;
 
     try {
-      const res = await fetch(`http://localhost:5000/api/complaints/${id}`, {
+      const res = await fetch(`https://smart-citizen-complaint-system.onrender.com/api/complaints/${id}`, {
         method: "DELETE"
       });
 

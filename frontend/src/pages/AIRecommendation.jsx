@@ -8,7 +8,7 @@ function AIRecommendation() {
 
   const analyze = async () => {
     try {
-      const res = await axios.post("http://localhost:5000/api/ai/analyze", {
+      const res = await axios.post("https://smart-citizen-complaint-system.onrender.com/api/ai/analyze", {
         description: text,
         category: category
       });

@@ -18,7 +18,7 @@ function ComplaintForm() {
   const handleSubmit = async (e) => {
     e.preventDefault();
 
-    await fetch("http://localhost:5000/api/complaints", {
+    await fetch("https://smart-citizen-complaint-system.onrender.com/api/complaints", {
       method: "POST",
       headers: {
         "Content-Type": "application/json"
